@@ -1,0 +1,11 @@
+/*
+  1. Aplicamos la regla de box-sizing a todos los elementos.
+  2. Reseteamos márgenes y paddings por defecto.
+*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}

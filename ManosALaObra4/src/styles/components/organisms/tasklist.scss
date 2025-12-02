@@ -1,0 +1,32 @@
+@use '../../base/variables' as *;
+
+// 1. Contenedor del botón de "ordenar"
+.task-list-header {
+  display: flex;
+  justify-content: flex-start; // Alinea el botón a la izquierda
+  margin-bottom: $u1; // Separa 8px de la lista
+}
+
+// 2. Estilos para la lista <ul>
+.task-list {
+  // Reseteo de estilos de lista
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  // Espaciado entre tareas
+  display: flex;
+  flex-direction: column;
+  gap: $u1; // 8px de espacio entre cada TaskItem
+}
+
+// 3. Estilos para el mensaje de "Lista Vacía"
+.empty-tasks-msg {
+  font-family: 'Roboto', sans-serif;
+  color: var(--color-text-secondary); // Usa el color secundario
+  font-size: $u3; // 24px
+  text-align: center;
+  
+  // Relleno para que no se pegue
+  padding: $u4 0; // 32px arriba y abajo
+}

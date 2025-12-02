@@ -1,0 +1,36 @@
+@use '../../base/variables' as *;
+
+/*
+  Estilos para el formulario de "Añadir Tarea"
+  (Corresponde al componente AddTask)
+*/
+.add-task-form {
+  // 1. Layout: Flexbox para alinear input y botón
+  display: flex;
+  align-items: center; // Centra verticalmente
+
+  // 2. Espaciado (según especificación)
+  padding: $u1; // 8px de separación de los bordes
+  gap: $u1; // 8px de separación entre input y botón
+
+  background-color: var(--color-component-bg);
+  border-radius: $border-radius-default;
+}
+
+/*
+  Reglas para los hijos (átomos) DENTRO del formulario
+*/
+.add-task-form {
+
+  // El input (que usa .text-input) debe crecer
+  // La clase .text-input ya tiene 24px y es transparente
+  .text-input {
+    flex-grow: 1;
+    // Ocupa todo el ancho menos el botón y el gap
+  }
+
+  // El botón (que usa .btn) no debe crecer ni encogerse
+  .btn {
+    flex-shrink: 0;
+  }
+}

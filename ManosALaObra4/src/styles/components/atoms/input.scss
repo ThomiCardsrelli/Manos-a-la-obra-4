@@ -1,0 +1,25 @@
+@use '../../base/variables' as *; // Asegúrate de que esta ruta esté bien
+
+/*
+  Estilos para el átomo Input (InputField)
+*/
+.text-input {
+  // 1. Estilos del texto y fondo
+  font-family: $font-family;
+  font-size: 16px;
+  line-height: $u3; // 24px (altura del input)
+  
+  // Fondo que hereda del tema
+  background-color: var(--color-background); 
+  color: var(--color-text-primary);
+
+  // 2. Bordes y padding
+  padding: $u1; // 8px de padding
+  border-radius: $border-radius-default;
+
+  // 3. AQUÍ ESTÁ EL CAMBIO: Borde rojo
+  border: $border-width-default solid red; // Borde rojo de 1px
+  
+  // 4. Asegura que el foco no cambie el tamaño del borde
+  outline: none; // Quita el contorno azul por defecto
+}

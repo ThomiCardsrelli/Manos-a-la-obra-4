@@ -1,0 +1,68 @@
+@use '../../base/variables' as *;
+
+/*
+  Estilos para la molécula de Tarea (.task-item)
+*/
+.task-item {
+  // 1. Layout (Flexbox)
+  display: flex;
+  align-items: center; // Alinea verticalmente al medio
+
+  // 2. Espaciado (según spec)
+  padding: $u1; // 8px en todos los lados
+  gap: $u1;      // 8px de separación entre hijos (checkbox, text, btns)
+
+  background-color: var(--color-component-bg);
+  border-radius: $border-radius-default;
+}
+
+/*
+  Reglas para los hijos DENTRO del .task-item
+*/
+.task-item {
+  
+  // 1. El átomo Checkbox
+  .checkbox {
+    flex-shrink: 0; // Evita que se encoja
+  }
+
+  // 2. Texto de la Tarea
+  &__text {
+    // Tipografía (según spec)
+    font-family: 'Roboto', sans-serif;
+    font-size: $u3; // 24px
+    color: var(--color-text-primary);
+
+    // Layout (ocupa espacio sobrante)
+    flex-grow: 1;
+    text-align: left;
+
+    // Quita el tachado por defecto
+    text-decoration: none;
+  }
+
+  // 3. Grupo de Botones a la derecha
+  &__buttons {
+    display: flex;
+    align-items: center;
+    gap: $u1;      // 8px de separación entre botones
+    flex-shrink: 0; // Evita que se encoja
+    
+    // Aquí adentro irán los .btn.btn--icon-only
+  }
+}
+
+/*
+  Modificador de estado: --completed
+*/
+.task-item--completed {
+  .task-item__text {
+    // Aplica tachado (según spec)
+    text-decoration: line-through;
+    // Opcional: Bajar opacidad para dar más feedback
+    color: var(--color-text-secondary);
+  }
+  
+  // Nota: El .checkbox debe tener la clase .checkbox--checked
+  // esto se aplicará desde la lógica de React.
+}

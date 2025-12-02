@@ -1,0 +1,32 @@
+@use '../../base/variables' as *;
+
+.checkbox {
+  // 1. Dimensiones (según spec)
+  width: $u3;  // 24px
+  height: $u3; // 24px
+
+  // 2. Borde (según spec)
+  border: 2px solid var(--color-text-primary);
+  border-radius: $border-radius-default; // 4px
+
+  // 3. Layout (para centrar el checkmark)
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  // 4. Color (del checkmark, si es un ícono SVG)
+  color: var(--color-text-primary);
+  
+  // Oculta el ícono de checkmark (que pondremos dentro) por defecto
+  > * {
+    visibility: hidden;
+  }
+
+  // Modificador de estado "checked"
+  &--checked {
+    // Muestra el ícono de checkmark
+    > * {
+      visibility: visible;
+    }
+  }
+}

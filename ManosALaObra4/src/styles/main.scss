@@ -1,0 +1,26 @@
+//base
+@use 'base/variables';
+@use 'base/base';
+@use 'base/theme';
+
+//Importamos los estilos de componentes.
+@use 'components/header';
+
+//átomos
+@use 'components/atoms/input';
+@use 'components/atoms/button';
+@use 'components/atoms/checkbox';
+@use 'components/atoms/divider';
+@use 'components/atoms/themetoggle';
+
+//organismo
+@use 'components/organisms/taskform';
+@use 'components/organisms/tasklist';
+
+
+//molecula
+@use 'components/molecules/taskitem';
+
+//layout
+@use 'layout/layout';
+

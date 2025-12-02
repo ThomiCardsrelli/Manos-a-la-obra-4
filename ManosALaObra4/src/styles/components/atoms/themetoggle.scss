@@ -1,0 +1,10 @@
+@use '../../base/variables' as *; // Para usar $u2
+
+.theme-toggle-container {
+  display: flex;
+  // 1. Usamos Flexbox para alinear el botón a la derecha
+  justify-content: flex-end; 
+  
+  // 2. Le damos un margen inferior (16px) para separarlo del título
+  margin-bottom: $u2; 
+}

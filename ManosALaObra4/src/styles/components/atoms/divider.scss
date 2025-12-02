@@ -1,0 +1,16 @@
+@use '../../base/variables' as *;
+
+/*
+  Estilos para el átomo .divider
+  (Suele usarse con un <hr> o un <div>)
+*/
+.divider {
+  width: 100%;
+  height: 2px; // Grosor de 2px (según spec)
+  
+  // Color automático por tema (según spec)
+  background-color: var(--color-divider);
+  
+  // Reseteamos el borde por si se usa en un <hr>
+  border: none;
+}

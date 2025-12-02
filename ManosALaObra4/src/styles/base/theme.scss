@@ -1,0 +1,39 @@
+@use 'sass:map';
+@use 'variables' as *; // <-- Asegúrate de que suba 1 nivel (o nada si está en la misma carpeta)
+
+:root {
+  // 1. TEMA LIGHT (definido por el mapa)
+  color-scheme: light; 
+  
+  --color-background: #{map.get($light-theme, background)};
+  --color-text-primary: #{map.get($light-theme, text)};
+  --color-text-secondary: #{map.get($light-theme, text-secondary)};
+  --color-border: #{map.get($light-theme, card-border)};
+  --color-component-bg: #{map.get($light-theme, card-bg)};
+  --color-divider: #{map.get($light-theme, divider)};
+}
+
+/*
+  TEMA DARK (definido por el mapa)
+*/
+body.dark-theme {
+  color-scheme: dark; 
+  
+  --color-background: #{map.get($dark-theme, background)};
+  --color-text-primary: #{map.get($dark-theme, text)};
+  --color-text-secondary: #{map.get($dark-theme, text-secondary)};
+  --color-border: #{map.get($dark-theme, card-border)};
+  --color-component-bg: #{map.get($dark-theme, card-bg)};
+  --color-divider: #{map.get($dark-theme, divider)};
+}
+
+/*
+  Aplicamos los colores base al <body>
+*/
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: $font-family;
+  
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}

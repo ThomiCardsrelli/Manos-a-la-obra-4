@@ -1,0 +1,24 @@
+// 1. ESTA ES LA LÍNEA QUE SOLUCIONA EL ERROR
+// Importa las variables subiendo 1 nivel (a 'styles')
+// y bajando a 'base'.
+@use '../base/variables' as *;
+
+/*
+  2. Creamos un "wrapper" o envoltorio principal para la app.
+*/
+.app-wrapper {
+  // Ahora $container-padding SÍ existe
+  padding-left: $container-padding;
+  padding-right: $container-padding;
+}
+
+/*
+  3. Creamos el contenedor de contenido.
+*/
+.content-container {
+  width: 100%;
+  // Y $container-max-width también
+  max-width: $container-max-width;
+  margin-left: auto;
+  margin-right: auto;
+}

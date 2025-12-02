@@ -1,0 +1,53 @@
+@use '../../base/variables' as *;
+
+/*
+  Estilos base para .btn
+*/
+.btn {
+  // 1. Reglas Generales
+  height: $u6; // 48px
+  background-color: transparent;
+  cursor: pointer;
+  
+  // 2. Color (automático por tema)
+  color: var(--color-text-primary);
+  border: $border-width-default solid var(--color-text-primary);
+  border-radius: $border-radius-default; // 4px
+
+  // 3. Tipografía
+  font-family: 'Roboto', sans-serif;
+  font-size: $u3; // 24px
+  text-decoration: none; // Para si se usa un <a> como botón
+
+  // 4. Layout (Flexbox)
+  // Usamos flex para centrar verticalmente y manejar icon+text
+  display: inline-flex;
+  align-items: center;
+  justify-content: center; // Centra por defecto (útil para icon-only)
+  
+  // Espacio entre icono y texto (para la variante icon-text)
+  gap: $u1; // 8px
+
+  // Padding base (será sobrescrito por las variantes)
+  padding: 0;
+
+  
+  /*
+    MODIFICADORES DE TIPO
+  */
+
+  // 1. Botón de Texto & 3. Botón de Icono y Texto
+  // (Ambos comparten el mismo padding lateral)
+  &--text-only,
+  &--icon-text {
+    padding-left: $u2;  // 16px
+    padding-right: $u2; // 16px
+  }
+
+  // 2. Botón de Icono
+  &--icon-only {
+    // Para que sea cuadrado, el ancho debe ser igual a la altura
+    width: $u6; // 48px
+    // No necesita padding, justify-content lo centra
+  }
+}

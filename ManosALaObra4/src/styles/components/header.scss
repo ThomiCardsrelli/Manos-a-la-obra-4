@@ -1,0 +1,15 @@
+@use '../base/variables' as *;
+
+/*
+  Estilos para el título principal de la App (Header 1)
+*/
+.app-title {
+  font-family: $font-family; // Usa la fuente de las variables
+  font-size: 36px;
+  
+  // Usa la variable CSS (que se define en _theme.scss)
+  color: var(--color-text-primary);
+  
+  font-weight: 700;
+  line-height: $u5; // 40px
+}
